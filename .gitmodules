@@ -1,69 +1,6 @@
-[submodule "Milestone0/libft"]
-	path = Milestone0/libft
-	url = https://github.com/Univers42/libft.git
-[submodule "Milestone1/GetNextLine"]
-	path = Milestone1/GetNextLine
-	url = https://github.com/Univers42/GetNextLine.git
-[submodule "Milestone3/MiniShell"]
-	path = Milestone3/MiniShell
-	url = https://github.com/Univers42/MiniShell.git
-[submodule "Testor/gnl_tester"]
-	path = Utils42/Testor/gnl_tester
-	url = https://github.com/Univers42/gnlTester.git
-[submodule "Testor/testor"]
-	path = Utils42/Testor/testor
-	url = https://github.com/Univers42/Testor.git
-[submodule "Testor/ft_printf_testor"]
-	path = Utils42/Testor/ft_printf_testor
-	url = https://github.com/Univers42/ft_printf_tester.git
-[submodule "Milestone1/ft_printf"]
-	path = Milestone1/ft_printf
-	url = https://github.com/Univers42/ft_printf_42.git
-[submodule "Milestone1/printf"]
-	path = Milestone1/printf
-	url = https://github.com/Univers42/ft_printf_42.git
 [submodule "GetNextLine"]
 	path = GetNextLine
 	url = https://github.com/Univers42/GetNextLine.git
-[submodule "Milestone1/get_next_line"]
-	path = Milestone1/get_next_line
-	url = https://github.com/Univers42/GetNextLine.git
-[submodule "Testor/TDD"]
-	path = Utils42/Testor/TDD
-	url = https://github.com/Univers42/TDD.git
-[submodule "Testor/Test_driven_development"]
-	path = Utils42/Testor/Test_driven_development
-	url = https://github.com/Univers42/TDD.git
-[submodule "Milestone1/born2beroot"]
-	path = Milestone1/born2beroot
-	url = https://github.com/LESdylan/setup_arch_linux.git
-[submodule "Milestone2/push-swap"]
-	path = Milestone2/push-swap
-	url = https://github.com/Univers42/push-swap.git
-[submodule "evals42"]
-	path = Utils42/evals42
-	url = https://github.com/Univers42/evals42.git
-[submodule "my_notes"]
-	path = Utils42/my_notes
-	url = https://github.com/LESdylan/mental-mosaic.git
-[submodule "Milestone2/fdf"]
-	path = Milestone2/fdf
-	url = https://github.com/Univers42/fdf.git
-[submodule "Milestone2/minitalk"]
-	path = Milestone2/minitalk
-	url = https://github.com/Univers42/minitalk.git
-[submodule "Milestone3/mini_shell"]
-	path = Milestone3/mini_shell
-	url = https://github.com/Univers42/mini_shell.git
-[submodule "Milestone3/philosopher"]
-	path = Milestone3/philosopher
-	url = https://github.com/Univers42/philosopher.git
-[submodule "Milestone0/web_lib_beta"]
-	path = Milestone0/web_lib_beta
-	url = https://github.com/LESdylan/documentation.git
-[submodule "Utils42/Examen42"]
-	path = Utils42/Examen42
-	url = https://github.com/Univers42/Examen42.git
 [submodule "libft"]
 	path = libft
 	url = https://github.com/Univers42/libft.git

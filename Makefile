@@ -6,7 +6,7 @@
 #  inside each project are left pinned to avoid breaking dependencies.
 #
 #  The companion GitHub Actions workflow (.github/workflows/update-submodule.yml)
-#  performs the same operations weekly and can be triggered manually.
+#  performs the same operations daily and can be triggered manually.
 #-------------------------------------------------------------------------------
 
 # ── Terminal colours & formatting ─────────────────────────────────────────────
@@ -174,7 +174,7 @@ discover:
 	@command -v gh >/dev/null 2>&1 || { echo "$(RED)$(BOLD)Error: gh CLI not found. Install it: https://cli.github.com$(RESET)"; exit 1; }
 	@echo "$(CYAN)$(BOLD)Scanning $(GITHUB_ORG) for public repos...$(RESET)"
 	@added=0; \
-	for repo in $$(gh repo list $(GITHUB_ORG) --public --no-archived --limit 200 \
+	for repo in $$(gh repo list $(GITHUB_ORG) --visibility=public --no-archived --limit 1000 \
 	              --json name --jq '.[].name' | sort); do \
 		[ "$$repo" = "Universe42" ] && continue; \
 		if git config --file .gitmodules --get "submodule.$${repo}.url" >/dev/null 2>&1; then \
