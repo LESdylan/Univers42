@@ -442,3 +442,72 @@
 [submodule "invisibility-cloak"]
 	path = invisibility-cloak
 	url = https://github.com/Univers42/invisibility-cloak.git
+[submodule "Examen42"]
+	path = Examen42
+	url = https://github.com/Univers42/Examen42.git
+[submodule "TDD"]
+	path = TDD
+	url = https://github.com/Univers42/TDD.git
+[submodule "Testor"]
+	path = Testor
+	url = https://github.com/Univers42/Testor.git
+[submodule "Univers42.github.io"]
+	path = Univers42.github.io
+	url = https://github.com/Univers42/Univers42.github.io.git
+[submodule "agent_qa_accessibility"]
+	path = agent_qa_accessibility
+	url = https://github.com/Univers42/agent_qa_accessibility.git
+[submodule "agent_qa_gdpr"]
+	path = agent_qa_gdpr
+	url = https://github.com/Univers42/agent_qa_gdpr.git
+[submodule "asap"]
+	path = asap
+	url = https://github.com/Univers42/asap.git
+[submodule "asap_harness"]
+	path = asap_harness
+	url = https://github.com/Univers42/asap_harness.git
+[submodule "cipher-vault"]
+	path = cipher-vault
+	url = https://github.com/Univers42/cipher-vault.git
+[submodule "community"]
+	path = community
+	url = https://github.com/Univers42/community.git
+[submodule "deos"]
+	path = deos
+	url = https://github.com/Univers42/deos.git
+[submodule "ft_printf_tester"]
+	path = ft_printf_tester
+	url = https://github.com/Univers42/ft_printf_tester.git
+[submodule "gnlTester"]
+	path = gnlTester
+	url = https://github.com/Univers42/gnlTester.git
+[submodule "grobase-cli"]
+	path = grobase-cli
+	url = https://github.com/Univers42/grobase-cli.git
+[submodule "harness42"]
+	path = harness42
+	url = https://github.com/Univers42/harness42.git
+[submodule "hydrawn"]
+	path = hydrawn
+	url = https://github.com/Univers42/hydrawn.git
+[submodule "hydrawn-site"]
+	path = hydrawn-site
+	url = https://github.com/Univers42/hydrawn-site.git
+[submodule "infra_ai"]
+	path = infra_ai
+	url = https://github.com/Univers42/infra_ai.git
+[submodule "mcp_asap"]
+	path = mcp_asap
+	url = https://github.com/Univers42/mcp_asap.git
+[submodule "meniscus"]
+	path = meniscus
+	url = https://github.com/Univers42/meniscus.git
+[submodule "playground"]
+	path = playground
+	url = https://github.com/Univers42/playground.git
+[submodule "polish"]
+	path = polish
+	url = https://github.com/Univers42/polish.git
+[submodule "polishrc_plugins"]
+	path = polishrc_plugins
+	url = https://github.com/Univers42/polishrc_plugins.git
