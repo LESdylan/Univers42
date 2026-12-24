@@ -511,3 +511,6 @@
 [submodule "polishrc_plugins"]
 	path = polishrc_plugins
 	url = https://github.com/Univers42/polishrc_plugins.git
+[submodule "dcompose"]
+	path = dcompose
+	url = https://github.com/Univers42/dcompose.git
