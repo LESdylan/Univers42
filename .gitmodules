@@ -514,3 +514,6 @@
 [submodule "dcompose"]
 	path = dcompose
 	url = https://github.com/Univers42/dcompose.git
+[submodule "jobRadar42"]
+	path = jobRadar42
+	url = https://github.com/Univers42/jobRadar42.git
